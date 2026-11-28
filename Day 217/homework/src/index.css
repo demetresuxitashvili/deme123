@@ -1,0 +1,31 @@
+body{
+  background-color: black;
+  display: flex;
+  justify-content: center;
+}
+
+h1{
+  color: white;
+}
+
+#btn1{
+  border: 2px solid white;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+}
+
+#btn2{
+  border: 2px solid white;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+}
+
+#a1{
+  color: white;
+}
+
+#a2{
+  color: white;
+}
